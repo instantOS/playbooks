@@ -63,8 +63,8 @@
       tags: n8n
     - role: dockerconf
       tags: dockerconf
-    - role: wikijs
-      tags: wikijs
+    # - role: wikijs
+    #   tags: wikijs
     - role: caddy
       tags: caddy
     - role: storagebox
@@ -73,8 +73,8 @@
       tags: minecraft
     - role: wg-easy
       tags: wg-easy
-    - role: hermes
-      tags: hermes
+    # - role: hermes
+    #   tags: hermes
     - role: postiz
       tags: postiz
   handlers:
