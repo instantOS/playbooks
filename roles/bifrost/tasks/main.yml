@@ -99,7 +99,7 @@
             - "{{ bifrost_listen_address }}:{{ bifrost_port }}:{{ bifrost_port }}"
           environment: "{{ bifrost_vpn_environment }}"
         bifrost:
-          image: maximhq/bifrost:v2.2.0
+          image: maximhq/bifrost:v2.2.6
           container_name: bifrost
           restart: unless-stopped
           network_mode: service:openfortivpn
