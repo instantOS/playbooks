@@ -59,8 +59,8 @@
     - geerlingguy.security
     - geerlingguy.docker
     - earlyoom
-    - role: n8n
-      tags: n8n
+    # - role: n8n
+    #   tags: n8n
     - role: dockerconf
       tags: dockerconf
     # - role: wikijs
@@ -71,12 +71,12 @@
       tags: storagebox
     - role: minecraft
       tags: minecraft
-    - role: wg-easy
-      tags: wg-easy
+    # - role: wg-easy
+    #   tags: wg-easy
     # - role: hermes
     #   tags: hermes
-    - role: postiz
-      tags: postiz
+    # - role: postiz
+    #   tags: postiz
   handlers:
     - name: Import basic handlers
       ansible.builtin.import_tasks: handlers/basics.yml
